@@ -1,0 +1,32 @@
+name: 피드백 남기기
+description: 프로젝트를 보고 든 생각을 자유롭게 남겨 주세요. 짧아도 괜찮아요.
+title: "[피드백] "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        봐 주셔서 감사합니다. 좋았던 점, 아쉬운 점, 궁금한 점 무엇이든 환영해요.
+  - type: dropdown
+    id: area
+    attributes:
+      label: 어떤 부분을 보셨나요?
+      multiple: true
+      options:
+        - README / 설명
+        - 코드
+        - 설계 / 구조
+        - 결과 / 측정
+        - 기타
+  - type: textarea
+    id: good
+    attributes:
+      label: 좋았던 점
+      description: 선택 사항이에요.
+  - type: textarea
+    id: improve
+    attributes:
+      label: 아쉬운 점이나 궁금한 점
+      description: 이해가 안 된 부분, 개선 아이디어, 질문 등
+    validations:
+      required: true
