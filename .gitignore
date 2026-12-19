@@ -1,0 +1,10 @@
+# 빌드 결과물
+*.o
+ftl_sim
+test_ftl
+test_nand
+*.exe
+
+# 개인 작업 메모 (공개하지 않음)
+PLANNING.md
+.claude/
